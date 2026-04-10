@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/sontv2/Workspace/Sown/ReactorKit/Sources/ReactorKit)",
+      "Bash(mkdir -p /Users/sontv2/Workspace/Sown/ReactorKit/Tests/ReactorKitTests)",
+      "Bash(swift build:*)",
+      "Bash(swift test:*)",
+      "Bash(grep:*)",
+      "Bash(xcodebuild -project ReactorKit-Example.xcodeproj -scheme ReactorKit-Example -destination 'platform=macOS' build)"
+    ]
+  }
+}
